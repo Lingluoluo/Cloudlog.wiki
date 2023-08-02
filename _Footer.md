@@ -1,3 +1,3 @@
-## See More
+## 查看更多
 
-[LoTW Import & Export Documentation](https://github.com/magicbug/Cloudlog/wiki/LoTW-Import-&-Export-Documentation)
+[LoTW 导入/导出文档](https://github.com/lingluoluo/Cloudlog/wiki/LoTW-Import-&-Export-Documentation)

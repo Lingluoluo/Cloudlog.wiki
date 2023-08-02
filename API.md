@@ -1,12 +1,12 @@
 ![](https://www.magicbug.co.uk/wp-content/uploads/2020/05/cloudlog-api-page.png)
 
-The Cloudlog API allows you to interact with Cloudlog via third-party tools, this might be radios, external logging applications or programs, you can generate two types of keys read-only or read/write depending on your requirements.
+Cloudlog API 允许您通过第三方工具与 Cloudlog 交互，这可能是无线电、外部日志记录应用程序或程序，您可以根据需要生成两种类型的只读或读/写密钥。
 
-At any time you can come to this section and delete keys to remove access.
+您可以随时访问此部分并删除密钥以删除访问权限。
 
 ## API/QSO/
 
-The QSO function allows you to send ADIF QSO strings via JSON to be imported into Cloudlog, dupe checking is handled on the fly and you can send more than one QSO at a time.
+QSO 功能允许您通过 JSON 发送 ADIF QSO 字符串以导入 Cloudlog，重复检查是动态处理的，您可以一次发送多个 QSO。
 
 ```json
 {
@@ -17,11 +17,11 @@ The QSO function allows you to send ADIF QSO strings via JSON to be imported int
 }
 ```
 
-* station_profile_id - This can be found when editing a station profile its a number and displayed in the URL string.
+* station_profile_id - 这可以在编辑电台配置文件时找到，它是一个数字并显示在 URL 字符串中。
 
 ## API/Radio
 
-### Standard Radio API Call
+### 标准无线电API调用
 
 ```javascript
 {
@@ -34,7 +34,7 @@ The QSO function allows you to send ADIF QSO strings via JSON to be imported int
 }
 ```
 
-### Satellite Data
+### 卫星数据
 
 ```javascript
 {
@@ -51,7 +51,7 @@ The QSO function allows you to send ADIF QSO strings via JSON to be imported int
 }
 ```
 
-### Radio API Call  - Cloudlog v2
+### 无线电 API 调用 - Cloudlog v2
 ```javascript
 {
     "key": "YOUR_API_KEY",          // API-Key
@@ -68,7 +68,7 @@ The QSO function allows you to send ADIF QSO strings via JSON to be imported int
 
 ## API/logbook_check_callsign
 
-This allows you to check if a callsign is in the logbook
+这允许您检查呼号是否在日志中
 
 ```javascript
 {
@@ -81,7 +81,7 @@ This allows you to check if a callsign is in the logbook
 
 ## API/logbook_check_grid
 
-This allows you to check if a grid is in the logbook
+这允许您检查网格是否在日志中
 
 ```javascript
 {
@@ -94,20 +94,20 @@ This allows you to check if a grid is in the logbook
 
 ## API/statistics
 
-Returns the active profile stats that would show on the dashboard
+返回将在仪表板上显示的活动配置文件统计信息
 
-* Todays QSOs
-* Months QSOs
-* Years QSOs
-* Total QSOs
+* 今天的 QSO
+* 本月的 QSO
+* 今年的 QSOs
+* QSO总数
 
-For this to work via V2 of Cloudlog and public access (i.e. not logged in) you need to provide a valid (e.g. read-only) API key in the URL. That simply needs to be set on the URL like:
+要通过 Cloudlog 的 V2 和公共访问（即未登录）进行此操作，您需要在 URL 中提供有效（例如只读）API 密钥。这只需要在 URL 上设置，例如：
 
 [https://m0abc.cloudlog.co.uk/index.php/statistics/clPutYourApiKeyHere](https://m0abc.cloudlog.co.uk/index.php/statistics/clPutYourApiKeyHere)
 
 ## API/station_info
 
-Returns information about stations (logbook locations) belonging to the user who has the corresponding API key:
+返回有关属于具有相应 API 密钥的用户的站点（日志位置）的信息:
 
 ```javascript:
 [
@@ -128,10 +128,10 @@ station_active: null
 ]
 ```
 
-For this to work via V2 of Cloudlog and public access (i.e. not logged in) you need to provide a valid (e.g. read-only) API key in the URL. That simply needs to be set on the URL like:
+要通过 Cloudlog 的 V2 和公共访问（即未登录）进行此操作，您需要在 URL 中提供有效（例如只读）API 密钥。这只需要在 URL 上设置，例如
 
 [https://m0abc.cloudlog.co.uk/index.php/api/station_info/clPutYourApiKeyHere](https://m0abc.cloudlog.co.uk/index.php/api/station_info/clPutYourApiKeyHere)
 
-## Legacy XML Query API
+## 旧版 XML 查询 API
 
-Cloudlog does have an API which can query the database see its page for more information [Legacy XML API](https://github.com/magicbug/Cloudlog/wiki/Api-interface)
+Cloudlog 确实有一个可以查询数据库的 API 有关更多信息，请参阅其页面 [遗留的 XML API](https://github.com/magicbug/Cloudlog/wiki/Api-interface)

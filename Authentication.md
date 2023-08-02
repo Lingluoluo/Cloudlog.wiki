@@ -1,5 +1,5 @@
-First time you enter to Cloudlog, you have to use the demo user, that's it, "**_m0abc_**" as user and "_**demo**_" as password.
+第一次进入Cloudlog时，您必须使用演示用户，即"**_m0abc_**"作为用户名，"_**demo**_"作为密码。
 
-Inside this demo user, you can create your real user, normally your callsign and a password, using the "Accounts" option on the "Admin" menu. This will be the account you are going to use normally. 
+在此演示用户中，您可以使用“管理员”菜单上的“帐户”选项创建真实用户，通常是呼号和密码。这将是您将正常使用的帐户。
 
-In your account you can create different Station Profiles for your different locations or callsigns.
+在您的帐户中，您可以为不同的位置或呼号创建不同的站点配置文件。

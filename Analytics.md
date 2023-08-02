@@ -1,9 +1,9 @@
-The Analytics dropdown has the following options:
+“分析”下拉菜单有以下选项:
 
-* Statistics provides info on QSO per year, mode and band, plus a list of satellites used.
-* Gridsquares can be viewed by band or satellites, the map starts at the high level and zooms through the sub and extended squares.
-* Distances worked are selected by band or satellites (not individual sats) and are displayed in a graph of distance against number of QSOs with callsigns listed at each range. Number of contacts and the detail of the furthest contact are also provided.
-* Days with QSOs are broken down by year and number of days then plotted in a graph.
-* DXCC Timeline shows DXCC contacts by date and prefix with a link to the details of the contact.
-* Accumulated statistics is used to see the accumulated number of DXCC, WAS, WAZ or IOTA that has been worked in your log. This can be filtered on band and/or mode. You can also choose to see it on a yearly basis or monthly basis. Depending on the size and filters, it can take a while to get a result.
-* Timeplotter is useful to analyze your own log to see when a dxcc or cq zone has been worked on a certain band. This can be useful to look for openings to certain parts of the world on a certain band.
+* 提供每年QSO的资料、模式和频带，以及使用的卫星名单。
+* 网格方块可以通过波段或卫星查看，地图从高缩放开始，然后通过小方块和扩展方块进行缩放。
+* 工作距离按波段或卫星(不是个别卫星)选择，并以距离与qso数目的图表显示，并在每个范围内列出呼号。还提供了触点的数量和最远触点的详细信息。
+* 有qso的天数按年份和天数划分，然后绘制在图表中。
+* DXCC时间线显示DXCC联系人的日期和前缀与联系的详细信息的链接。
+* 累积统计数据用于查看在日志中工作的DXCC, WAS, WAZ或IOTA的累积数量。这可以在频带和/或模式上进行过滤。您还可以选择按年或按月查看。根据大小和过滤器的不同，可能需要一段时间才能得到结果。
+* 时间绘图仪用于分析您自己的日志，以查看何时dxcc或cq区域在某个频段上工作。这对于在特定波段上寻找通往世界某些地区的传播是有用的。

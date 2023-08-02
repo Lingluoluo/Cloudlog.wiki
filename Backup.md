@@ -1,6 +1,6 @@
-The backup section allows you to download copies of your notes and all ADIF entries at the moment, this will be expanded to other features.
+备份部分允许您下载笔记和所有ADIF的副本，这将扩展到其他功能。
 
-You can automate the ADIF backup and the Notes backup. To do it via CRON, you need to make a read-only API key, and provide it.
+您可以自动执行 ADIF 备份和 Notes 备份。要通过 CRON 执行此操作，您需要生成一个只读 API 密钥并在URL中提供它。
 ```bash
 # Backup ADIF for all station locations related to API-key (and user), every day at midnight
 0 0 * * * curl --silent https://<URL-To-Cloudlog>/index.php/backup/adif/<APIKEY> &>/dev/null
@@ -9,7 +9,7 @@ You can automate the ADIF backup and the Notes backup. To do it via CRON, you ne
 0 0 * * * curl --silent https://<URL-To-Cloudlog>/index.php/backup/notes/<APIKEY> &>/dev/null
 ```
 
-If you want to download the backups by a cronjob on a regular basis you can use the following shell script. It initiates the backup and downloads the file afterwards. Replace <API_KEY> and <CLOUDLOG_URL> with your appropriate values.
+如果要定期通过 cronjob 下载备份，可以使用以下 shell 脚本。它启动备份并在之后下载文件。将<API_KEY>和<CLOUDLOG_URL>替换为适当的值。
 
 ```sh
 #!/bin/sh

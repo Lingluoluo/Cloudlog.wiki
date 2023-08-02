@@ -1,1 +1,1 @@
-With the ADIF Import/Export function it is easily possible for you to import logs from third party programs like WSJTX or other digimode-programs or to export ADIF-files to other programs for example QSL-Label-printing-programs like BV Label (https://www.df3cb.com/bv/).
+使用ADIF导入/导出功能，您可以轻松地从第三方程序(如WSJTX或其他数字模式程序)导入日志，或者将ADIF文件导出到其他程序(如qsl标签打印程序，如BV Label)(https://www.df3cb.com/bv/).
