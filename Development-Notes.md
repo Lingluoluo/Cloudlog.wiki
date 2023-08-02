@@ -1,0 +1,42 @@
+Work in progress to try to define some coding standards & rules to make things easier
+
+* **ALL** Code must be commented. (PRs without code comments will not be merged till added)
+* Code is Tabbed 4 Spaces (can be fixed if it's not)
+* Any Javascript where possible must be stored within a separate file within assets/js/sections unless otherwise not suitable.
+* New Controllers must have an associated method to match, this must contain ALL features for this item, do not add items to other models.
+* SQL queries must be limited and designed to be fast as possible this keeps Cloudlog fast as possible
+* Pull Request must be tested and if they aren't they will be rejected, no time frames given for merging its best efforts only.
+
+## Security guidelines:
+* Never trust userinput. Means: doublecheck posted Variables for scope. e.g.: Page for Logbook-Editing shows only Logbook of logged in User. If you want to edit the book you pass the id of the Log to a function within the controller. the passed ID MUST be checken (if it belongs to the User) before processing
+* All controllers, which modify data and which are invoked only by Users/Admin, MUST check if the User is authorized to call the functions. This is best done at the constructor.
+* All other controllers for visitors MUST check not to leak (protected) data
+* All other controllers, invoked by cron, MUST not disclose any data to the User/cron which invokes the script. e.g.: LotW-Upload invoked by cron MUST not show which QSOs are uploaded
+* Never assume default-values to critical functions.
+
+
+## Global Options
+
+If you have a feature that requires a global configuration option that is something that is needed for logged in or logged out but isn't for just one user only then this should be placed in the Global 'options' table
+
+The table has the following fields
+
+* option_name - the name of the option.
+* option_value - the options value
+* autoload - this is either "yes" or "no" and will mean the options loaded for everyone or not, things like usernames and passwords shouldn't be autoloaded.
+
+## Page Design
+
+* Page functional headings are H2
+
+### button colours
+- Blue Solid = Add something, activate something, or perform any other primary action.
+- Blue Outline = Edit, change or update something.
+- Red = Delete something or make an irreversible change.
+- Grey = Deactivate something.
+- Yellow = Reset something or clear a field (no permanent delete).
+- Green = Search.
+
+## Assets
+
+Assets must be stored locally not CDNs and placed correctly within the /assets folder
