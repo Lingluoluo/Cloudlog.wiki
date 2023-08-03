@@ -1,1 +1,1 @@
-Within the CQ-Award page you can find a map displayed with all the CQ-zones. The zones are clickable, and leads to a page with QSOs worked in the CQ-zone.
+在CQ奖项页面中，您可以找到显示所有CQ区域的地图。这些区域是可点击的，并指向一个页面，其中包含在CQ区域中工作的QSO。

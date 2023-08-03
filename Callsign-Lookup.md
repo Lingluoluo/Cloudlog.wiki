@@ -1,11 +1,11 @@
-Callsign lookup is supported using the HamQTH (Free) or QRZ XML Subscription service (Paid).
+使用HamQTH（免费）或QRZ XML订阅服务（付费）进行呼号查找。
 
-## Setup
+## 设置
 
 ### QRZ
-If you have purchased a QRZ XML Subscription you can configure Cloudlog to use it by doing the following
+如果您购买了 QRZ XML 订阅，则可以通过执行以下操作来配置 Cloudlog 以使用它
 
-In `/application/config/config.php` update the following
+在 `/application/config/config.php` 更新以下内容
 
 ```php
 $config['callbook'] = "qrz";
@@ -14,25 +14,24 @@ $config['qrz_password'] = "";
 $config['use_fullname'] = true;
 ```
 
-The username and password are the ones you use to login to QRZ.<br>
-**NOTE:** Do NOT use the sign '#' in your password, when use remove it .. to give good search result !
+用户名和密码是您用于登录 QRZ 的用户名和密码。<br>
+**注意:** 请勿在密码中使用符号“#”，使用时将其删除。
 
-**NOTE:** If you want to fetch the full name (first and surname) and store it in your database, set $config['use_fullname'} = true, as displayed above.
+**注意:** 如果要获取全名（名字和姓氏）并将其存储在数据库中，请设置 $config['use_fullname'} = true，如上所示。
 
-**NOTE:** even if you haven't purchased a subscription, QRZ will return the following fields via the XML interface ...
+**注意:** 即使您没有购买订阅，QRZ 也会通过 XML 接口返回以下字段......
 
-* First name ``<fname>``
-* Last name ``<name>``
-* Town/City ``<addr2>``
-* State (USA only) ``<state>``
-* Country ``<country>``
+* 名``<fname>``
+* 城市 ``<addr2>``
+* 州 (仅限美国) ``<state>``
+* 国家/地区 ``<country>``
 
-... sufficient to populate a few fields in the log!  There may, however, be a limit to the number of lookups you can do, although this may apply to the web pages only and not the XML interface (unconfirmed - at the time of writing I'm up to 246 lookups in the last 24 hrs without a subscription!)
+...足以在日志中填充几个字段！但是，您可以执行的查找次数可能会受到限制，尽管这可能仅适用于网页，而不适用于 XML 界面（未经证实 - 在撰写本文时，我在过去 246 小时内最多进行了 24 次查找，没有订阅！
 
 # HamQTH
-If you want to use HamQTH you need to configure the following items
+如果要使用 HamQTH，则需要配置以下项
 
-In `/application/config/config.php` update the following
+在 `/application/config/config.php` 更新以下内容
 
 ```php
 $config['callbook'] = "hamqth";
@@ -41,6 +40,6 @@ $config['hamqth_password'] = "";
 $config['use_fullname'] = true;
 ```
 
-The username and password are the ones you use to login to hamqth.
+用户名和密码是您用于登录hamqth的用户名和密码。
 
-**NOTE:** If you want to fetch the full name (first and surname) and store it in your database, set $config['use_fullname'} = true, as displayed above.
+**注意:** 如果要获取全名（名字和姓氏）并将其存储在数据库中，请设置 $config['use_fullname'} = true，如上所示。
