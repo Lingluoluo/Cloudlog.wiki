@@ -37,7 +37,7 @@ Cloudlog运行在web服务器之上，通常称为[LAMP](https://lamp.sh/) ，�
     * [[QSO模式]]
     * [[比赛]]
     * [无线电接口](https://github.com/lingluoluo/Cloudlog/wiki/Radio-Interface)
-    * [[ADIF导入/导出]
+    * [[ADIF导入/导出]]
     * [Logbook of The World](https://github.com/lingluoluo/Cloudlog/wiki/LoTW-Import-&-Export-Documentation)
     * [[eQSL]]
     * [[OQRS]]
@@ -46,7 +46,7 @@ Cloudlog运行在web服务器之上，通常称为[LAMP](https://lamp.sh/) ，�
 * [[仪表盘]]
 * [[日志]]
 * [[登录QSO]]
-    * [[QSO详细信息]
+    * [[QSO详细信息]]
 * [[笔记]]
 * [[分析]]
 * [[奖项]]
